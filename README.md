@@ -1,125 +1,162 @@
-Hi, I'm Dania Sarosh 👋
 
-Web Developer | Software Engineering Student | Aspiring AI Engineer
+<div align="center">
 
-I build responsive websites and web applications while continuously strengthening my software engineering skills.
+# DANIA SAROSH
 
-I'm interested in understanding how technology works behind the scenes — from designing user interfaces and developing backend logic to managing databases and building complete applications.
+### Web Developer | Software Engineering Student | AI Enthusiast
 
-I believe in learning through practical projects, experimenting with new technologies, and improving with every line of code.
+Building meaningful digital experiences through code, curiosity, and continuous learning.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniasarosh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dania-sarosh-qazi-7ab362419/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniasgraphics02@gmail.com)
+
+*Turning ideas into applications, one project at a time.*
+
+</div>
 
 ---
 
-👩‍💻 About Me
+## 01. About Me
+
+I'm Dania Sarosh, a software engineering student and developer interested in building complete, functional web applications.
+
+I enjoy understanding how different components work together — from frontend interfaces and backend logic to databases and application architecture.
 
 - 🎓 Software Engineering Student
-- 💻 Focused on Web Development and Software Engineering.
-- 🌐 Interested in Frontend and Backend Development.
-- 🗄️ Working with PHP, MySQL, JavaScript and Laravel.
-- 🤖 Exploring AI technologies and AI-assisted development.
-- 🚀 Building practical projects to strengthen my development skills.
-- 📚 Continuously learning, experimenting and improving.
+- 💻 Interested in Full-Stack Web Development.
+- 🌐 Exploring frontend and backend technologies.
+- 🗄️ Working with PHP, MySQL and Laravel.
+- 🤖 Exploring AI technologies and intelligent applications.
+- 🚀 Learning by building practical projects.
 
 ---
 
-🛠️ Tech Stack
+## 02. Technology Stack
 
-Frontend Development
+**Frontend Development**
 
-HTML • CSS • JavaScript • Bootstrap
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-Backend Development
+**Backend & Database**
 
-PHP • Laravel
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Database
+**Development Tools**
 
-MySQL
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-Tools & Platforms
+**Currently Exploring**
 
-Git • GitHub • VS Code • Canva • AI Development Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
-🚀 Featured Projects
+## 03. Featured Projects
 
-🎵 Melodix — Music Streaming Web Application
+### 🎵 Melodix
+**Music Streaming & Catalogue Management Platform**
 
-A music-focused web application designed to organize and explore music through artists, albums, songs and music videos.
+A music-focused web application designed to organize and manage music content.
 
-Key Features & Development Areas:
-
-- Music catalogue and database management.
-- Artist, album and song organization.
+- Artist, album and song management.
+- Database-driven music catalogue.
 - Music video management.
-- Admin panel and content management.
-- Database-driven application functionality.
+- Administrative dashboard.
+- Backend and database integration.
 
-Technologies: PHP • MySQL • HTML • CSS • JavaScript
+`PHP` `MySQL` `HTML` `CSS` `JavaScript`
 
-🔗 Repository: [Add Melodix Repository Link]
+🔗 **[Explore Melodix](https://github.com/daniasarosh/Melodix
+)**
 
----
+### 🎓 EduVerse
+**Educational Platform**
 
-🎓 EduVerse — Educational Platform
+An educational platform concept focused on helping students discover learning opportunities and educational resources.
 
-An educational platform designed to help students discover courses, books, institutes and career pathways.
+`HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
-Technologies: HTML • CSS • JavaScript • PHP • MySQL
+🔗 **[Explore EduVerse](https://github.com/daniasarosh/EduVerse)**
 
----
+### 🖼️ LumiGallery
+**Interactive Image Gallery**
 
-🖼️ LumiGallery — Interactive Image Gallery
+A visual web experience focused on responsive layouts, interactive elements and user experience.
 
-A responsive and interactive image gallery focused on clean design, usability and smooth user experience.
+`HTML` `CSS` `JavaScript`
 
-Technologies: HTML • CSS • JavaScript
+🔗 **[Explore LumiGallery](https://github.com/daniasarosh/CodeAlpha_LumiGallery)**
 
----
+### 🧮 Calcify
+**Web-Based Calculator**
 
-🧮 Calcify — Web-Based Calculator
+A browser-based calculator featuring calculation history and light/dark themes.
 
-A modern web-based calculator featuring calculation history, responsive design and light/dark themes.
+`HTML` `CSS` `JavaScript`
 
-Technologies: HTML • CSS • JavaScript
-
----
-
-📌 What I'm Currently Working On
-
-- Strengthening my programming and software engineering fundamentals.
-- Improving my Python programming skills.
-- Learning backend development and database concepts.
-- Building more complete and practical web applications.
-- Exploring AI development, LLMs and AI-powered applications.
-- Improving my problem-solving and development workflow.
+🔗 **[Explore Calcify](https://github.com/daniasarosh/Calcify
+)**
 
 ---
 
-📊 My Development Journey
+## 04. Current Focus
 
-I'm focused on learning by building.
+| Area | Learning Direction |
+|---|---|
+| Programming | Strengthening fundamentals |
+| Python | Building programming proficiency |
+| Backend | APIs and server-side development |
+| Databases | SQL and database design |
+| AI Development | LLMs and AI-powered applications |
+| AI Agents | Exploring automation and MCP |
 
-Rather than only collecting technologies, I aim to understand how different parts of a web application work together — from frontend interfaces and backend logic to databases and project structure.
-
-I believe real progress comes from experimentation, consistency and solving actual problems.
-
-«Build → Learn → Improve → Repeat.»
+**Long-term goal:** Becoming an AI Software Engineer with strong software engineering foundations.
 
 ---
 
-🤝 Let's Connect
+## 05. My Development Philosophy
+
+I believe the best way to understand technology is to build with it.
+
+Rather than simply collecting programming languages and frameworks, I focus on understanding how things work, solving problems and creating practical applications.
+
+Every project teaches me something new.
+
+<div align="center">
+
+### BUILD → LEARN → IMPROVE → REPEAT.
+
+*Progress over perfection. Consistency over shortcuts.*
+
+</div>
+
+---
+
+## 06. Let's Connect
 
 I'm open to connecting with developers, students, creators and potential collaborators.
 
-- 💼 LinkedIn: "Dania Sarosh" (https://www.linkedin.com/in/dania-sarosh-qazi-7ab362419/)
-- 💻 GitHub: "@daniasarosh" (https://github.com/daniasarosh)
-- 📸 Instagram: "@daniasarosh.dev" (https://www.instagram.com/daniasarosh.dev/)
-- 📘 Facebook: "Dania Sarosh" (https://www.facebook.com/share/1dgA4Kk8pr/)
-- 📧 Email: "daniasgraphics02@gmail.com" (mailto:daniasgraphics02@gmail.com)
-- 📱 WhatsApp: "Professional Inquiries" (https://wa.me/923719232600?text=Hi+Dania%2C+I+found+your+profile+on+Instagram+and+would+like+to+discuss+a+project)
+- 💼 **LinkedIn:** [Dania Sarosh](https://www.linkedin.com/in/dania-sarosh-qazi-7ab362419/)
+- 💻 **GitHub:** [@daniasarosh](https://github.com/daniasarosh)
+- 📸 **Instagram:** [@daniasarosh.dev](https://www.instagram.com/daniasarosh.dev/)
+- 📘 **Facebook:** [Dania Sarosh](https://www.facebook.com/share/1dgA4Kk8pr/)
+- 📧 **Email:** [daniasgraphics02@gmail.com](mailto:daniasgraphics02@gmail.com)
+- 📱 **WhatsApp:** [Professional Inquiries](https://wa.me/923719232600)
 
 ---
 
-🌱 Building, learning, improving — one project at a time.
+<div align="center">
+
+*An ongoing journey of curiosity, creativity and engineering.*
+
+**Thanks for visiting my corner of GitHub! 👋**
+
+</div>
